@@ -32,7 +32,7 @@
 [vultr入口](https://www.vultr.com/?ref=7557271)
 
 第7家是bluehost，这是一家非常知名的美国vps厂商，服务器特点就是性价比高，我们可以看到它最便宜的是2.09每月，配置是2g内存 无限流量，而且bluehost还支持试用和退款。我买的是它美国机房的服务器，在网速方面，中规中矩，下载平均速度100M-200M左右，上传速度10M-90M左右；另外bluehost最牛逼的是它的硬件性能，cpu跑分竟然达到了4367分，它是采用的AMD的cpu。 所以对于高密集计算要求高的朋友可以选择他家的服务器。
-[bluehost入口](https://bluehost.sjv.io/aNePYW)
+[bluehost入口](https://bluehost.sjv.io/Tim-VPS)
 
 第8家是jtti，这是一家新加坡的vps厂商，它最吸引人的是他家的新加坡机房vps，是支持cn2优质线路的。它最便宜的套餐是40/年的这个，折合到每月平均每月4美元。 经过测试发现，线路果真走的是cn2gia线路，而且 网速也是中规中矩。IP质量也是属于isp线路，对于做跨境电商的朋友很友好。所以如果你的业务是面向新加坡的，可以考虑这家vps。
 [jtti入口](https://www.jtti.cc/zh/sg_ecs.html?k=RK0E77)
